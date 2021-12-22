@@ -1,1 +1,1 @@
-# Welcome to the InteractiveChat-DiscordSRV-Addon wiki!
+### Welcome to the InteractiveChat-DiscordSRV-Addon wiki!
