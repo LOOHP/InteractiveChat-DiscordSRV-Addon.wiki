@@ -20,5 +20,6 @@ If you have multiple resource packs, the `Order` list behaves exactly like how i
 Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloadtexture`**
 ## Step 5
 ### Give it a try!
+![Image2](https://imgur.com/SDJ4Dd1.png)
 ***
 In case you want to check which pack is installed, you can run the command `/icd status`
