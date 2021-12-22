@@ -17,7 +17,7 @@ Resources:
 If you have multiple resource packs, the `Order` list behaves exactly like how it works in the game, ones at the top override ones at the bottom.
 ## Step 4
 ### Apply the changes
-Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloadtexture`**
+Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloadtexture`** *(Execute order matters!)*
 ## Step 5
 ### Give it a try!
 ![Image2](https://imgur.com/SDJ4Dd1.png)
