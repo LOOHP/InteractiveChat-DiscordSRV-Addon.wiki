@@ -6,7 +6,9 @@ InteractiveChat-DiscordSRV-Addon loads block and item models directly from model
 - Fonts
 
 These blocks/items/features can still be customized via resource packs but they will not be in the vanilla Minecraft format.
-The assets of these blocks and items are located at `assets\minecraft\textures\interactivechatdiscordsrvaddon` or `assets\minecraft\models\interactivechatdiscordsrvaddon`
+The assets of these blocks and items are located at one of these folders.
+- `assets\minecraft\textures\interactivechatdiscordsrvaddon`
+- `assets\minecraft\models\interactivechatdiscordsrvaddon`
 
 # Installation
 InteractiveChat-DiscordSRV-Addon supports resource pack loading since 4.1.0. Here are the steps to install your own resource pack.<br>
