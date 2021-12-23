@@ -1,4 +1,14 @@
-# Resource Pack
+# Exceptions
+InteractiveChat-DiscordSRV-Addon loads block and item models directly from model JSON files since 4.1.0, with the **exception of a few blocks/items/features** (for now).
+- Banners
+- Shield
+- Spawn Eggs
+- Fonts
+
+These blocks/items/features can still be customized via resource packs but they will not be in the vanilla Minecraft format.
+The assets of these blocks and items are located at `assets\minecraft\textures\interactivechatdiscordsrvaddon` or `assets\minecraft\models\interactivechatdiscordsrvaddon`
+
+# Installation
 InteractiveChat-DiscordSRV-Addon supports resource pack loading since 4.1.0. Here are the steps to install your own resource pack.<br>
 **In this example I will be installing the [Faithful 32x resource pack for Minecraft 1.18](https://faithful.team/faithful-1-18/)**
 ## Step 1
