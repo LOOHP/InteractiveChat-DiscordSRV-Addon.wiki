@@ -3,7 +3,7 @@ InteractiveChat-DiscordSRV-Addon loads block and item models directly from model
 - Spawn Eggs
 - Fonts
 
-These blocks/items/features can still be customized via resource packs but they will not be in the vanilla Minecraft format.
+These blocks/items/features, as well as **certain block entities** (like chests and conduits), can still be customized via resource packs but they will not be in the vanilla Minecraft format.
 The assets of these blocks and items are located at one of these folders.
 - `assets\minecraft\textures\interactivechatdiscordsrvaddon`
 - `assets\minecraft\models\interactivechatdiscordsrvaddon`
