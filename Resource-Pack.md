@@ -1,7 +1,5 @@
 # Exceptions
 InteractiveChat-DiscordSRV-Addon loads block and item models directly from model JSON files since 4.1.0, with the **exception of a few blocks/items/features** (for now).
-- Banners (Patterns still loaded from Vanilla assets location)
-- Shield (Patterns still loaded from Vanilla assets location)
 - Spawn Eggs
 - Fonts
 
