@@ -1,7 +1,6 @@
 # Exceptions
 InteractiveChat-DiscordSRV-Addon loads block and item models directly from model JSON files since 4.1.0, with the **exception of a few blocks/items/features** (for now).
 - Spawn Eggs
-- Fonts
 
 These blocks/items/features, as well as **certain block entities** (like chests and conduits), can still be customized via resource packs but they will not be in the vanilla Minecraft format.
 The assets of these blocks and items are located at one of these folders.
