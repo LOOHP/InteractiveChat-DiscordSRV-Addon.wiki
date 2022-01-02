@@ -30,6 +30,7 @@ If you have multiple resource packs, the `Order` list behaves exactly like how i
 Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloadtexture`** *(Execute order matters!)*
 ## Step 5
 ### Give it a try!
-![Image2](https://i.imgur.com/Ah08hcZ.png)
+![Image2](https://i.imgur.com/Ah08hcZ.png)<br>
+*This image contains textures not present in Faithful 32x 1.18*
 ***
 In case you want to check which pack is installed, you can run the command `/icd status`
