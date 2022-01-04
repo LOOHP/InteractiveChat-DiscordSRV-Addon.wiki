@@ -1,5 +1,5 @@
 # Exceptions
-InteractiveChat-DiscordSRV-Addon loads block and item models directly from model JSON files since 4.1.0, with the **exception of the following**:
+InteractiveChat-DiscordSRV-Addon loads block and item directly from resource pack assets since 4.1.0, with the **exception of the following**:
 - Certain GUIs
 - Spawn Eggs
 
