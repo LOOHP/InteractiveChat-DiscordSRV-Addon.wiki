@@ -17,7 +17,7 @@ InteractiveChat-DiscordSRV-Addon supports resource pack loading since 4.1.0. Her
 ## Step 2
 ### Put your unzipped resource pack in the `plugins/InteractiveChatDiscordSrvAddon/resources/` folder
 Here I have named my resource pack `1.18`
-![Image1](https://i.imgur.com/SYjeLWw.png)
+![Image1](https://i.imgur.com/MNwMyH2.png)
 ## Step 3
 ### Put the name of your resource pack into the InteractiveChatDiscordSrvAddon config
 ```yaml
