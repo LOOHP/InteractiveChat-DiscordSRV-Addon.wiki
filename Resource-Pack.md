@@ -12,6 +12,7 @@ InteractiveChat-DiscordSRV-Addon supports resource pack loading since 4.1.0. Her
 **In this example I will be installing the [Faithful 32x resource pack for Minecraft 1.18](https://faithful.team/faithful-1-18/)**
 ## Step 1
 ### Unzip the resource pack you've downloaded
+The `assets` folder of the resource pack should be inside your unzipped folder. In my case, the `assets` folder will be inside the folder `1.18`.
 ## Step 2
 ### Put your unzipped resource pack in the `plugins/InteractiveChatDiscordSrvAddon/resources/` folder
 Here I have named my resource pack `1.18`
