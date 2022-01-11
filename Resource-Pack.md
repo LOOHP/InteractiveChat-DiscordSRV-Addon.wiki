@@ -13,14 +13,15 @@ InteractiveChat-DiscordSRV-Addon supports resource pack loading since 4.1.0. Her
 ### __These steps work on InteractiveChat-DiscordSRV-Addon version 4.1.1.3 or above__
 ## Step 1
 ### Put your resource pack in the `plugins/InteractiveChatDiscordSrvAddon/resources/` folder
-Here I have named my resource pack `1.18`
-![Image1](https://i.imgur.com/MNwMyH2.png)
+Here I have named my resource pack `1.18.zip`
+Both **folders** and **zip files** are supportet.
+![Image1](https://i.imgur.com/hFPV89m.png)
 ## Step 2
 ### Put the name of your resource pack into the InteractiveChatDiscordSrvAddon config
 ```yaml
 Resources:
   Order:
-    - "1.18"
+    - "1.18.zip"
 ```
 If you have multiple resource packs, the `Order` list behaves exactly like how it works in the game, **ones at the top override ones at the bottom**.
 ## Step 3
