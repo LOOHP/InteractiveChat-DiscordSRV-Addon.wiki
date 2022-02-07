@@ -1,5 +1,5 @@
 # Exceptions
-InteractiveChat-DiscordSRV-Addon loads block and item directly from resource pack assets, with the **exception of the following**:
+InteractiveChat-DiscordSRV-Addon loads all resources *(including but not limited to textures, models and fonts)* directly from resource pack assets, with the **exception of the following**:
 - Certain GUIs
 
 The above mentioned, as well as **certain built-in block entities** (like chests and conduits), can still be customized via resource packs but they will not be in the vanilla Minecraft format.
