@@ -32,7 +32,6 @@ Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloa
 ## Step 4
 ### Give it a try!
 ![Image2](https://i.imgur.com/YUXHYcV.png)<br>
-***
 # Troubleshooting
 If you want to check which pack is installed and which pack is loaded correctly, you can run the command `/icd status`<br>
 <br>
