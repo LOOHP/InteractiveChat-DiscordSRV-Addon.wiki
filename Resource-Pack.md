@@ -35,7 +35,7 @@ Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloa
 ***
 In case you want to check which pack is installed, you can run the command `/icd status`<br>
 <br>
-![Image3](https://i.imgur.com/2UgMerL.png)<br>
+![Image3](https://i.imgur.com/Dm8Luzp.png)<br>
 You can **hover on** each of the packs to see their descriptions or a short reason why it failed to load.<br>
 <br>
 Successfully loaded resource packs will be shown in **green**, if there is a problem, it will be shown in **red**.<br>
