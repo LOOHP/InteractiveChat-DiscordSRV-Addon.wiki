@@ -28,7 +28,7 @@ Resources:
 If you have multiple resource packs, the `Order` list behaves exactly like how it works in the game, **ones at the top take precedence over the ones at the bottom**.
 ## Step 3
 ### Apply the changes
-Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloadtexture`** *(Execute order matters!)*
+Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloadtexture`** *(Execution order matters!)*
 ## Step 4
 ### Give it a try!
 ![Image2](https://i.imgur.com/YUXHYcV.png)<br>
@@ -36,7 +36,7 @@ Either **restart your server** or **run `/icd reloadconfig` and then `/icd reloa
 If you want to check which pack is installed and which pack is loaded correctly, you can run the command `/icd status`<br>
 <br>
 ![Image3](https://i.imgur.com/Dm8Luzp.png)<br>
-You can **hover on** each of the packs to see their descriptions or a short reason why it failed to load.<br>
+You can **hover over** each of the packs to see their descriptions or a short reason why it failed to load.<br>
 <br>
 Successfully loaded resource packs will be shown in **green**, if there is a problem, it will be shown in **red**.<br>
 **If it is in red, you should take a look at the console output for errors.**
