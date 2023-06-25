@@ -1,8 +1,8 @@
 # Exceptions
-InteractiveChat-DiscordSRV-Addon loads all resources *(including but not limited to textures, models and fonts)* directly from resource pack assets, with the **exception of the following**:
+InteractiveChat-DiscordSRV-Addon loads all resources *(including but not limited to textures, models, and fonts)* directly from resource pack assets, with the **exception of the following**:
 - Certain GUIs
 
-The above mentioned, as well as *(including but not limited to)* **certain built-in block entities** *(like chests and conduits)*, can still be customized via resource packs but they will not be at the normal vanilla Minecraft resource location.
+The above mentioned, as well as *(including but not limited to)* **certain built-in block entities** *(like chests, and conduits)*, can still be customized via resource packs but they will not be at the normal vanilla Minecraft resource location.
 The assets of these resources are located in one of these folders:
 - `assets/minecraft/textures/interactivechatdiscordsrvaddon`
 - `assets/minecraft/models/interactivechatdiscordsrvaddon`
