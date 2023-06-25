@@ -39,4 +39,5 @@ If you want to check which pack is installed and which pack is loaded correctly,
 You can **hover over** each of the packs to see their descriptions or a short reason why it failed to load.<br>
 <br>
 Successfully loaded resource packs will be shown in **green**, if there is a problem, it will be shown in **red**.<br>
-**If it is in red, you should take a look at the console output for errors.**
+**If it is in red, you should take a look at the console output for errors.**<br>
+An error in the console during resource pack load does not necessarily means your pack failed to load.
